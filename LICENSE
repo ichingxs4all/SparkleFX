@@ -1,0 +1,38 @@
+MIT License
+
+SparkleFX is a port of the audio effects in the Plinky synth firmware
+(https://github.com/plinkysynth/plinky_public). The Plinky software is
+licensed under the MIT License by its author, Alex Evans (mmalex). This port
+keeps that license.
+
+Copyright (c) Alex Evans (original Plinky firmware DSP code)
+Copyright (c) 2026 SparkleFX contributors (port to an Arduino/PlatformIO library)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Notes from the original Plinky LICENSE.md
+
+- Plinky's logo, front panel and other graphic design are CC BY-SA 4.0. None of
+  those are included here.
+- The Plinky author asks that derived works make clear they are distinct from
+  the original Plinky, and recommends not using the Plinky name for derived
+  products. That is why this library has its own name. SparkleFX is not made,
+  endorsed or supported by the Plinky team: please do not send them questions
+  about it.

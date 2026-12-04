@@ -1,0 +1,83 @@
+{
+  "name": "SparkleFX",
+  "version": "0.1.0",
+  "description": "The audio effects of the Plinky synth as a reusable library: shimmer reverb, wobbly tape delay, soft saturator, high-pass, auto level, stereo width and voice low-pass gates.",
+  "keywords": [
+    "audio",
+    "dsp",
+    "reverb",
+    "delay",
+    "shimmer",
+    "effects",
+    "synth",
+    "plinky"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ichingxs4all/SparkleFX.git"
+  },
+  "authors": [
+    {
+      "name": "Alex Evans",
+      "url": "https://github.com/plinkysynth/plinky_public"
+    },
+    {
+      "name": "ichingxs4all",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": "*",
+  "headers": "SparkleFX.h",
+  "build": {
+    "srcDir": "src",
+    "flags": [
+      "-O2"
+    ]
+  },
+  "export": {
+    "exclude": [
+      "extras/host_test/*.wav"
+    ]
+  },
+  "examples": [
+    {
+      "name": "FxChainBenchmark",
+      "base": "examples/FxChainBenchmark",
+      "files": [
+        "FxChainBenchmark.ino"
+      ]
+    },
+    {
+      "name": "SingleEffects",
+      "base": "examples/SingleEffects",
+      "files": [
+        "SingleEffects.ino"
+      ]
+    },
+    {
+      "name": "ESP32_I2S",
+      "base": "examples/ESP32_I2S",
+      "files": [
+        "ESP32_I2S.ino"
+      ]
+    },
+    {
+      "name": "RP2040_I2S",
+      "base": "examples/RP2040_I2S",
+      "files": [
+        "RP2040_I2S.ino"
+      ]
+    },
+    {
+      "name": "Teensy_AudioLibrary",
+      "base": "examples/Teensy_AudioLibrary",
+      "files": [
+        "Teensy_AudioLibrary.ino"
+      ]
+    }
+  ]
+}

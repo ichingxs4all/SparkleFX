@@ -1,0 +1,6 @@
+.DS_Store
+.pio/
+.vscode/
+build/
+*.wav
+extras/host_test/host_test
